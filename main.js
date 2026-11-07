@@ -23,8 +23,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const imgEl = document.getElementById("profile-image");
     if (imgEl) imgEl.src = p.profileImage || "";
 
-    const resumeEl = document.getElementById("profile-resume");
-    if (resumeEl) resumeEl.href = p.resumeLink;
+    ["hero-resume", "profile-resume"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.href = p.resumeLink || "Alagesan_CV_2026.pdf";
+    });
 
     // Email buttons
     ["profile-email","about-email","footer-email","nav-contact","cta-email"].forEach(id => {
@@ -57,7 +59,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (scholarEl) scholarEl.href = p.googleScholarUrl;
 
     // Footer Last Updated Date
-    setText("last-update", p.lastUpdated || "06 Nov 2026");
+    setText("last-update", p.lastUpdated || "07 Nov 2026");
 
     // ── Helper to Render Alternating Cards ────────────────────────────────────────
     function renderCards(containerId, itemsArray) {
