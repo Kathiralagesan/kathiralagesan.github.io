@@ -59,7 +59,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (scholarEl) scholarEl.href = p.googleScholarUrl;
 
     // Footer Last Updated Date
-    setText("last-update", p.lastUpdated || "07 Nov 2026");
+    setText("last-update", p.lastUpdated || "29 Nov 2026");
 
     // ── Helper to Render Alternating Cards ────────────────────────────────────────
     function renderCards(containerId, itemsArray) {

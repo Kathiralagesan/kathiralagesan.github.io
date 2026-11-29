@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Open-source browser-based laboratory utilities for proteomics reagent planning and GHS/CLP chemical safety labeling by Dr. Kathirvel Alagesan.">
+    <meta name="google-site-verification" content="M2EP-Uqpj0NQas1eNHSiCozvgyFSXLWA8i90FR-kQQc" />
+    <title>Laboratory Utilities | Dr. Kathirvel Alagesan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header { padding: 145px 3rem 55px; text-align: center; }
+
+        .utility-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+        .utility-entry {
+            padding: 3.5rem 0;
+            border-bottom: 2px solid rgba(44, 38, 62, 0.16);
+        }
+        .utility-entry:first-child {
+            padding-top: 1rem;
+        }
+        .utility-entry:last-child {
+            border-bottom: none;
+            padding-bottom: 1rem;
+        }
+        .utility-eyebrow {
+            font-family: var(--font-heading);
+            font-size: 0.9rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--color-bg-teal);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        .utility-title {
+            font-family: var(--font-heading);
+            font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+            color: var(--color-bg-navy);
+            text-transform: uppercase;
+            margin: 0 0 1.15rem 0;
+            line-height: 1.2;
+        }
+        .utility-text {
+            font-size: 1.12rem;
+            line-height: 1.8;
+            color: rgba(44, 38, 62, 0.94);
+            max-width: 960px;
+            margin-bottom: 1.1rem;
+        }
+        .utility-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 1.1rem;
+            align-items: center;
+            margin: 1.4rem 0 1.85rem;
+        }
+        .utility-tag {
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            color: var(--color-accent);
+        }
+        .utility-tag-sep {
+            color: rgba(44, 38, 62, 0.35);
+            font-weight: 700;
+        }
+        .utility-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.9rem;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .page-header { padding: 120px 1.5rem 45px; }
+            .utility-entry { padding: 2.5rem 0; }
+        }
+    </style>
+</head>
+<body class="bg-peach">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">KA.</a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">← Back to Main</a></li>
+                <li><a href="platform-details.html">Platform</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="https://kathiralagesan.github.io/silambu/" target="_blank" style="color: var(--color-bg-teal); font-weight: 700;">SILAMBU ↗</a></li>
+            </ul>
+            <a href="mailto:alagesan@mpusp.mpg.de" class="nav-cta">Contact</a>
+        </div>
+    </nav>
+
+    <!-- 1. Header (NAVY) -->
+    <header class="page-header bg-navy">
+        <div class="section-content">
+            <div style="font-family: 'Fira Code', monospace; font-size: 0.9rem; letter-spacing: 0.12em; color: var(--color-bg-pink); text-transform: uppercase; margin-bottom: 0.85rem; font-weight: 600;">
+                Open Wet-Lab Software · Dr. Kathirvel Alagesan · MPUSP
+            </div>
+            <h1 style="font-size: clamp(2.6rem, 5vw, 4.6rem); margin: 0;">Laboratory Utilities</h1>
+        </div>
+    </header>
+
+    <!-- 2. Tagline Banner (TEAL) -->
+    <div class="tagline-banner bg-teal">
+        <div class="tagline-content">
+            <h2>Practical Web Tools for Bench Proteomics &amp; Chemical Safety</h2>
+            <p>
+                Browser-based calculators and classification utilities developed to standardize day-to-day reagent preparation, secondary container labeling, and experimental reproducibility. All applications run locally in the browser with no backend or data upload.
+            </p>
+        </div>
+    </div>
+
+    <!-- 3. Utilities List (PEACH - Clean Editorial Layout) -->
+    <main>
+        <section class="section bg-peach">
+            <div class="section-content">
+                <div class="utility-list">
+
+                    <!-- Tool 01: Laboratory GHS / CLP Label Studio -->
+                    <article id="ghs-label-studio" class="utility-entry">
+                        <span class="utility-eyebrow">Chemical Safety &amp; Mixture Classification · EU CLP Regulation (EC) No 1272/2008</span>
+                        <h2 class="utility-title">Laboratory GHS / CLP Mixture Label Studio</h2>
+                        <p class="utility-text">
+                            A client-side web application and Python CLI for generating Globally Harmonized System (GHS) and EU CLP hazard labels for laboratory buffers, LC-MS mobile phases, and custom multi-component mixtures. The tool evaluates mixtures across molar (<code>M</code>, <code>mM</code>) and percentage (<code>% v/v</code>, <code>% w/v</code>, <code>% w/w</code>) concentration units against EU CLP Annex I classification criteria and Article 26 pictogram precedence rules.
+                        </p>
+                        <p class="utility-text">
+                            Includes an offline registry of 55+ common laboratory reagents, optional live NCBI PubChem lookup by CAS number, 38 standard proteomics buffer presets, minimal bench and full hazard label layouts, and calibrated A4/Letter vector SVG and 300-DPI PDF export.
+                        </p>
+                        <div class="utility-tags">
+                            <span class="utility-tag">GHS / EU CLP</span>
+                            <span class="utility-tag-sep">·</span>
+                            <span class="utility-tag">Chemical Safety</span>
+                            <span class="utility-tag-sep">·</span>
+                            <span class="utility-tag">LC-MS Mobile Phases</span>
+                            <span class="utility-tag-sep">·</span>
+                            <span class="utility-tag">PubChem Lookup</span>
+                            <span class="utility-tag-sep">·</span>
+                            <span class="utility-tag">Vector SVG &amp; PDF</span>
+                        </div>
+                        <div class="utility-actions">
+                            <a href="https://kathiralagesan.github.io/GHS_Label/" target="_blank" class="author-chip" style="background: var(--color-bg-navy); color: #ffffff; border: 2px solid var(--color-bg-navy); font-size: 0.92rem; padding: 0.6rem 1.35rem; box-shadow: none;">
+                                <i class="fas fa-external-link-alt" style="margin-right: 0.4rem; color: var(--color-bg-pink);"></i> Launch Label Studio ↗
+                            </a>
+                            <a href="https://github.com/Kathiralagesan/GHS_Label" target="_blank" class="author-chip" style="background: transparent; color: var(--color-bg-navy); border: 2px solid var(--color-bg-navy); font-size: 0.92rem; padding: 0.6rem 1.35rem; box-shadow: none;">
+                                <i class="fab fa-github" style="margin-right: 0.4rem;"></i> GitHub Repository ↗
+                            </a>
+                            <a href="https://doi.org/10.5281/zenodo.24572631" target="_blank" class="author-chip" style="background: rgba(50, 111, 100, 0.1); color: var(--color-bg-teal); border: 2px solid var(--color-bg-teal); font-size: 0.9rem; padding: 0.6rem 1.25rem; box-shadow: none;">
+                                DOI: 10.5281/zenodo.24572631 ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Tool 02: TMT Reagent & Labeling Calculator -->
+                    <article id="tmt-calculator" class="utility-entry">
+                        <span class="utility-eyebrow">Isobaric Labeling &amp; Reagent Planning · Companion Utility to SILAMBU</span>
+                        <h2 class="utility-title">TMT Reagent &amp; Labeling Calculator</h2>
+                        <p class="utility-text">
+                            A responsive, browser-based recipe calculator for multiplexed isobaric peptide labeling (TMT10-plex). Given the dried peptide amount, target peptide concentration, TMT stock strength, and desired organic solvent fraction, the calculator determines exact buffer, TMT reagent, supplemental acetonitrile, and hydroxylamine quench volumes per labeling channel.
+                        </p>
+                        <p class="utility-text">
+                            Supports dynamic switching between mass concentration (<code>µg/µL</code>) and molarity (<code>mM</code>), reagent vial reconstitution planning, local parameter persistence, and one-click printable bench protocols.
+                        </p>
+                        <div class="utility-tags">
+                            <span class="utility-tag">Isobaric Labeling</span>
+                            <span class="utility-tag-sep">·</span>
+                            <span class="utility-tag">TMT10-plex</span>
+                            <span class="utility-tag-sep">·</span>
+                            <span class="utility-tag">Reagent Planning</span>
+                            <span class="utility-tag-sep">·</span>
+                            <span class="utility-tag">Quantitative Proteomics</span>
+                        </div>
+                        <div class="utility-actions">
+                            <a href="https://kathiralagesan.github.io/tmt-calculator/" target="_blank" class="author-chip" style="background: var(--color-bg-navy); color: #ffffff; border: 2px solid var(--color-bg-navy); font-size: 0.92rem; padding: 0.6rem 1.35rem; box-shadow: none;">
+                                <i class="fas fa-external-link-alt" style="margin-right: 0.4rem; color: var(--color-bg-pink);"></i> Launch Calculator ↗
+                            </a>
+                            <a href="https://github.com/Kathiralagesan/tmt-calculator" target="_blank" class="author-chip" style="background: transparent; color: var(--color-bg-navy); border: 2px solid var(--color-bg-navy); font-size: 0.92rem; padding: 0.6rem 1.35rem; box-shadow: none;">
+                                <i class="fab fa-github" style="margin-right: 0.4rem;"></i> GitHub Repository ↗
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p class="footer-sub">&copy; Dr. Kathirvel Alagesan · Last updated: <span id="last-update">29 Nov 2026</span></p>
+            <div class="footer-links">
+                <a id="footer-orcid" href="https://orcid.org/0000-0002-7596-5558" target="_blank">ORCID</a>
+                <a id="footer-pubmed" href="https://pubmed.ncbi.nlm.nih.gov/?term=Alagesan+K%5BAuthor%5D&sort=date" target="_blank">PubMed</a>
+                <a id="footer-email" href="mailto:alagesan@mpusp.mpg.de">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

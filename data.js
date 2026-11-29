@@ -13,15 +13,15 @@ const cvData = {
     about: "Proteins are rarely static or uniform. Dynamic post-translational modifications, particularly glycosylation, and molecular interactions collectively influence cellular communication, host–pathogen encounters, and immune defense. Resolving this fine-grained molecular complexity and understanding its biological consequences has been the central theme of my work in mass spectrometry.\n\nAs Project Leader in Proteomics at the Max Planck Unit for the Science of Pathogens (MPUSP), I direct the proteomics research platform while pursuing independent research in analytical glycoproteomics and host–pathogen glycobiology. Over the past 15 years, my work has spanned large-scale proteomics, glycoproteomics, and structural glycomics, with a dedicated focus on site-specific glycopeptide analysis and isomeric glycan characterization. Across platform collaborations and research initiatives, my research has expanded to investigate how distinct PTMs coexist and cross-talk, how proteins associate with RNA, and what the molecular composition of extracellular vesicles and secretomes can reveal.\n\nMethod development remains central to how I approach these questions. When existing workflows cannot provide the needed molecular detail, I improve them through microscale sample preparation, complementary fragmentation strategies, or ion mobility-based separations. My goal is always to make demanding molecular analyses more sensitive, reliable, and accessible.\n\nI also believe that developing an analytical method is only part of the work; making data transparent and results reproducible matters just as much. This motivates my development of open-source informatics tools, including the Karuppar MS-QC system within the SILAMBU data suite. As an Open Science Ambassador for the Max Planck Society, I actively advocate for FAIR data practices and the wider adoption of open, community-driven analytical workflows.",
     profileImage: "profile.jpg",
     resumeLink: "Alagesan_CV_2026.pdf",
-    lastUpdated: "07 Nov 2026"
+    lastUpdated: "29 Nov 2026"
   },
 
   platform: [
     {
       title: "Proteomics Platform Leadership",
-      description: "I manage state-of-the-art mass spectrometry operations providing end-to-end analytical services to >30 researchers across MPUSP and collaborating institutes. Since 2021, the platform has delivered results for over 200 registered project submissions and 25 external collaborations, backed by automated liquid-handling robotics, our Karuppar automated LC-MS/MS QC system, and FAIR-compliant data dissemination.",
+      description: "The Proteomics Platform at MPUSP provides mass spectrometry infrastructure, workflow development, and analytical support for internal research groups and external collaborators. Since 2021, the platform has supported more than 200 registered project submissions and 25 external collaborations, combining automated sample preparation, continuous LC-MS/MS quality monitoring, and reproducible data processing.",
       image: "images/exploris480.jpeg",
-      tags: ["Infrastructure Management", "Orbitrap MS", "High-Throughput Workflows", "Collaborative Science"],
+      tags: ["Infrastructure Management", "Orbitrap MS", "Automated Workflows", "Collaborative Science"],
       link: "platform-details.html"
     }
   ],
@@ -29,24 +29,24 @@ const cvData = {
   researchPillars: [
     {
       id: "next-gen-proteomics",
-      title: "Next-Generation Proteomic Technologies",
-      description: "To tackle the immense micro- and macro-heterogeneity of glycoproteins, we develop robust, high-throughput analytical methodologies. We are breaking traditional analytical norms to improve glycopeptide coverage and resolve complex isomeric glycan structures in clinical and biological samples.",
+      title: "Analytical Technologies for Glycoproteomics",
+      description: "Glycoproteins often carry diverse glycan structures across multiple modification sites, making complete characterization challenging with standard single-protease workflows. We develop and refine mass spectrometry methods to improve glycopeptide enrichment, sequence coverage, and isomer resolution across clinical and biological samples.",
       image: "images/Illu_Glyco.svg",
       tags: ["Method Development", "Protease Multiplexing", "Isomeric Resolution", "Analytical Chemistry"],
       link: "research.html"
     },
     {
       id: "systems-glycobiology",
-      title: "Systems Glycobiology & Host-Pathogen Interactions",
-      description: "Bacteria reshape their proteomes to survive stress and infection. Our research investigates how protein glycosylation and post-translational remodeling govern microbial pathogenesis. By capturing dynamic proteome alterations, PTMs, and molecular interaction networks across both pathogen and host, we aim to uncover how major human pathogens, like S. pyogenes, exploit the host glycome to establish niche colonization and drive severe, invasive disease.",
+      title: "Host-Pathogen Interactions & Glycobiology",
+      description: "Bacteria remodel their proteomes to adapt to environmental stress and infection. We investigate how protein glycosylation and post-translational modifications contribute to microbial adaptation and host-pathogen interactions, studying how human pathogens such as S. pyogenes alter their surface and secreted proteins during colonization.",
       image: "images/Bacteria.svg",
       tags: ["Systems Glycobiology", "Infection Dynamics", "Host-Pathogen Interactions", "S. pyogenes"],
       link: "research.html"
     },
     {
       id: "proteome-informatics",
-      title: "Advanced Proteome Informatics",
-      description: "(Glyco)Proteomics is a data-rich field, but extracting biological meaning requires sophisticated tools. We are building the SILAMBU modular ecosystem to seamlessly translate raw mass spectrometry data into structured biological knowledge. This framework emphasizes interactive data visualization, reproducible pipelines, and FAIR principles, culminating in the Proteomics Knowledgebase.",
+      title: "Computational Proteomics & Open Tools",
+      description: "Interpreting complex mass spectrometry datasets requires reliable tools for quality control, statistical evaluation, and peptide-level inspection. We develop the SILAMBU toolkit, an open-source collection of modular applications for automated LC-MS/MS performance monitoring, quantitative data analysis, and interactive visualization.",
       image: "images/Informatics.svg",
       tags: ["FAIR Data", "Bioinformatics", "Data Visualization", "SILAMBU Ecosystem"],
       link: "https://kathiralagesan.github.io/silambu/"
